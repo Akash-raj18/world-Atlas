@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "countryName": "India",
+    "capital": "New Delhi",
+    "population": 1428627663,
+    "interestingFact": "India has the largest democracy in the world."
+  },
+  {
+    "id": 2,
+    "countryName": "Japan",
+    "capital": "Tokyo",
+    "population": 125836021,
+    "interestingFact": "Japan consists of over 6,800 islands."
+  },
+  {
+    "id": 3,
+    "countryName": "Brazil",
+    "capital": "Brasilia",
+    "population": 203062512,
+    "interestingFact": "Brazil is home to the Amazon Rainforest."
+  },
+  {
+    "id": 4,
+    "countryName": "Germany",
+    "capital": "Berlin",
+    "population": 83240525,
+    "interestingFact": "Germany is known for its engineering excellence."
+  },
+  {
+    "id": 5,
+    "countryName": "Canada",
+    "capital": "Ottawa",
+    "population": 38929902,
+    "interestingFact": "Canada has more lakes than any other country."
+  },
+  {
+    "id": 6,
+    "countryName": "Australia",
+    "capital": "Canberra",
+    "population": 26713205,
+    "interestingFact": "Australia is both a country and a continent."
+  },
+  {
+    "id": 7,
+    "countryName": "Russia",
+    "capital": "Moscow",
+    "population": 144444359,
+    "interestingFact": "Russia is the largest country in the world by land area."
+  },
+  {
+    "id": 8,
+    "countryName": "France",
+    "capital": "Paris",
+    "population": 68042591,
+    "interestingFact": "France is the most visited country in the world."
+  },
+  {
+    "id": 9,
+    "countryName": "China",
+    "capital": "Beijing",
+    "population": 1411750000,
+    "interestingFact": "China has the largest population in the world."
+  },
+  {
+    "id": 10,
+    "countryName": "South Africa",
+    "capital": "Pretoria",
+    "population": 60414495,
+    "interestingFact": "South Africa has three capital cities."
+  }
+]
